@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <title>blind-ab</title>
+  <rect width="240" height="200" rx="28" fill="#FAF6EB"/>
+  <path fill="#10263A" d="M60 172L109 24H131L180 172H156L120 55L84 172Z"/>
+  <g fill="none" stroke="#10263A" stroke-linecap="round">
+    <path stroke-width="12" d="M28 94H212"/>
+    <path stroke-width="5" d="M33 95V116M207 95V116"/>
+  </g>
+  <g fill="#007561" fill-rule="evenodd">
+    <path id="b" transform="translate(33 140) scale(1.05)" d="M-18 -25 H2 Q19 -25 19 -12 Q19 -4 12 -1 Q21 2 21 11 Q21 25 3 25 H-18Z M-6 -15 V-5 H1 Q7 -5 7 -10 Q7 -15 1 -15Z M-6 4 V15 H2 Q9 15 9 9.5 Q9 4 2 4Z"/>
+    <use href="#b" x="174"/>
+  </g>
+</svg>
