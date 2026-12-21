@@ -1,4 +1,8 @@
-# blind-ab
+<p align="center">
+  <img src="assets/logo.svg" width="156" height="130" alt="A balance shaped like an A with two hanging B letters">
+</p>
+
+<h1 align="center">blind-ab</h1>
 
 **Compare two outputs without revealing who made them or forcing a winner.**
 
