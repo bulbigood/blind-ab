@@ -30,7 +30,8 @@ For a batch, name any groups that could change your decision **before** inspecti
 
 - **A blind comparison.** The agent checks for identifying clues and pauses if removing them would distort the samples.
 - **An overall result and [planned groups](references/slices.md).** See wins, Mixed verdicts, distinct source cases and exclusions. Repeated samples do not become new source cases.
-- **Optional follow-up.** With separate approval, [inspect the reasons](references/analysis.md), [explore patterns](references/discovery.md) or [check whether the verdict changes](references/bias.md) on a repeat, with a different judge or with the sides swapped. These checks never overwrite the original tally.
+- **An explanation, even with no Mixed verdicts.** The agent reviews all judge feedback, explains strengths and weaknesses, and identifies what to improve or investigate before suggesting another experiment.
+- **Optional follow-up.** With separate approval, [reassess the question](references/analysis.md), [explore new groupings](references/discovery.md) or [check whether the verdict changes](references/bias.md) on a repeat, with a different judge or with the sides swapped. These checks never overwrite the original tally.
 
 This [protocol](SKILL.md) reports one judge's preferences. It does not split live traffic, run a statistical significance test or establish a universal winner.
 

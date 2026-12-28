@@ -1,6 +1,6 @@
 # Judge diagnostics
 
-Use only evidence already visible during validation or approved analysis. Cite the pair and discrepancy: a verdict contradicting its reasons, an invented difference, an ignored requirement, inconsistent use of the same criterion in comparable cases, or repeated rewards for irrelevant traits such as length or formatting. Respect the active question's boundaries.
+Use only evidence already visible during validation, feedback review or approved follow-up. Cite the pair and discrepancy: a verdict contradicting its reasons, an invented difference, an ignored requirement, inconsistent use of the same criterion in comparable cases, or repeated rewards for irrelevant traits such as length or formatting. Respect the active question's boundaries.
 
 These are reasons to propose a check, not proof of bias or grounds to discard a valid verdict. Do not start a pattern search or rerun without separate approval.
 

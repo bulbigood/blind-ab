@@ -1,4 +1,4 @@
-# Analyze an approved leaf
+# Reassess the question after approval
 
 Count pairs, not bullets. Review every blinded Mixed reply for effects preventing a choice. Contrast decisive replies when available. For a [planned contrast](slices.md#report), include both sides and counterexamples even with zero Mixed. Do not search for new groups without [discovery approval](discovery.md). In order:
 
