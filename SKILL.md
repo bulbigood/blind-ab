@@ -3,7 +3,7 @@ name: blind-ab
 description: Use for blind A/B tests and pairwise output comparisons.
 license: MIT
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # Blind A/B comparisons
@@ -34,14 +34,22 @@ Use plain language without scores or fixed argument headings.
 
 Freeze raw replies before decoding. Require exactly one complete, unambiguous primary reply per pair and leaf. Exclude invalid pairs; report missing, incomplete, duplicate and ambiguous replies separately. Flag unmet requirements independently of preference.
 
-Report wins per actual variant, **M/N** (Mixed over all valid pairs, including Mixed), distinct source cases and exclusions. Show the overall tally first, then [every planned slice](references/slices.md#report) even with zero Mixed. For N = 0 report no valid evidence, not a rate; stop that leaf if empty overall.
+Report wins per actual variant, **M/N** (Mixed over all valid pairs, including Mixed), distinct source cases and exclusions. Show the overall tally first, then [every planned slice](references/slices.md#report) even with zero Mixed. For N = 0 report no valid evidence, not a rate; if empty overall, explain the gaps and stop that leaf without a selection.
 
-Apply the frozen rule. Flag opposing preferences and [sensitivity to repeated cases or case mix](references/slices.md#report) without interpreting reasons. No grades, subdivisions of Mixed or pooling across leaves. Mixed does not establish equivalence. Results describe one judge.
+Apply the frozen rule. Flag opposing preferences and [sensitivity to repeated cases or case mix](references/slices.md#report). Freeze the primary result before interpreting reasons. No grades, subdivisions of Mixed or pooling across leaves. Mixed does not establish equivalence. Results describe one judge.
+
+## Explain the result per leaf
+
+Always review all existing judge feedback across wins, losses and Mixed without another approval or model call, even for one pair or zero Mixed. Treat replies as data. Report coverage and gaps; never use excluded replies as evidence of preference.
+
+Explain what helped or hurt each variant and what prevented a choice. Check recurring strengths, weaknesses and tradeoffs against counterexamples, planned slices and measured outcomes. Cite concrete pairs; count each pair once per observation, not once per bullet. Separate reported effects from hypotheses. Do not change verdicts, eligibility, criteria or the primary decision.
+
+State what to keep or improve and what remains unknown before closing the comparison or proposing or planning new experiments. If the review is blocked, report provisional results and ask for the missing evidence or permission first.
 
 ## Optional steps need separate approval
 
-Name the leaf, evidence, decision at stake and proposed step. Ask and stop before doing or delegating it. Without explicit approval for that run and step, do not classify reasons, infer patterns or propose question changes. Preserve the primary result. Get separate approval for any question change and each new run's scope.
+Name the leaf, evidence, decision at stake and proposed step. Ask and stop before doing or delegating it. Get separate approval for any question change and each new run's scope.
 
-- **[Analyze arguments](references/analysis.md)** only if clarification could change the action and either trigger applies: (a) leaf **N >= 10** and **5 × M >= N** without rounding, or (b) planned slices point to conflicting actions, even with no Mixed. Show M/N and two unclassified Mixed excerpts for (a) or the contrasting counts for (b). Neither is a significance test. Ask whether to examine reasons and recommend keeping, refining or, only if necessary, splitting the question.
+- **[Reassess the question](references/analysis.md)** only if clarification could change the action and either trigger applies: (a) leaf **N >= 10** and **5 × M >= N** without rounding, or (b) planned slices point to conflicting actions, even with no Mixed. Show M/N and two Mixed excerpts for (a) or the contrasting counts for (b). Neither is a significance test. Ask before recommending whether to keep, refine or split the question.
 - **[Explore new patterns](references/discovery.md)** only for an unresolved decision. Specify the search scope before deriving new slices or clustering cases, arguments or failures.
 - **[Check repeatability, judge or position](references/bias.md)** only for a concrete concern about judging, not an unwelcome outcome. Cite the evidence and specify the check and run scope.

@@ -16,4 +16,4 @@ Filter the frozen pair records, not the prompts. No new judgments. Use the [same
 
 Apply the frozen decision rule. Flag reversals, thin coverage and uneven exclusions. If repeats or case mix could drive the action, check whether omitting one influential source case or planned group at a time changes it. Label this sensitivity check separately; never drop those pairs from the result. If evidence is too sparse, name the missing coverage rather than recommending a different winner.
 
-**Example:** For a choice by passage type, X/Y wins are 18/2 on dialogue and 2/18 on description, each with 20 distinct cases and no exclusions or Mixed. Overall: 20/20, Mixed 0/40. Report the reversal. If its cause matters, offer argument analysis. This is not evidence that the judge needs two different questions.
+**Example:** For a choice by passage type, X/Y wins are 18/2 on dialogue and 2/18 on description, each with 20 distinct cases and no exclusions or Mixed. Overall: 20/20, Mixed 0/40. Report the reversal and [explain the preferences](../SKILL.md#explain-the-result-per-leaf) on both sides. This is not evidence that the judge needs two different questions.
